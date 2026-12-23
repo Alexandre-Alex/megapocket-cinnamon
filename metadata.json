@@ -1,0 +1,8 @@
+{
+    "uuid": "process-watcher@megapocket",
+    "name": "MegaPocket Process Watcher",
+    "description": "Identifica processos responsáveis por alto consumo de CPU e RAM.",
+    "version": "0.1",
+    "max-instances": 1,
+    "prevent-decorations": true
+}
