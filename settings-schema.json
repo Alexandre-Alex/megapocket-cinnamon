@@ -1,0 +1,62 @@
+{
+    "poll_interval": {
+        "type": "spinbutton",
+        "default": 3,
+        "min": 2,
+        "max": 30,
+        "step": 1,
+        "units": "segundos",
+        "description": "Intervalo de verificação"
+    },
+    "ram_global_threshold": {
+        "type": "spinbutton",
+        "default": 50,
+        "min": 10,
+        "max": 95,
+        "step": 1,
+        "units": "%",
+        "description": "Ativar análise quando a RAM usada atingir"
+    },
+    "ram_process_threshold": {
+        "type": "spinbutton",
+        "default": 30,
+        "min": 5,
+        "max": 100,
+        "step": 1,
+        "units": "%",
+        "description": "Alertar quando um processo representar esta parcela da RAM usada"
+    },
+    "cpu_global_threshold": {
+        "type": "spinbutton",
+        "default": 70,
+        "min": 10,
+        "max": 100,
+        "step": 1,
+        "units": "%",
+        "description": "Ativar análise quando o uso total da CPU atingir"
+    },
+    "cpu_process_threshold": {
+        "type": "spinbutton",
+        "default": 50,
+        "min": 5,
+        "max": 100,
+        "step": 1,
+        "units": "%",
+        "description": "Alertar quando um processo atingir esta parcela da capacidade total da CPU"
+    },
+    "notifications_enabled": {
+        "type": "checkbox",
+        "default": true,
+        "description": "Ativar notificações"
+    },
+    "ignore_cooldown_minutes": {
+        "type": "spinbutton",
+        "default": 5,
+        "min": 1,
+        "max": 120,
+        "step": 1,
+        "units": "minutos",
+        "description": "Tempo de pausa ao clicar em Ignorar"
+    }
+}
+
