@@ -1,0 +1,10 @@
+{
+    "uuid": "web-search@megapocket",
+    "name": "Pesquisa Web / Launcher",
+    "description": "Pesquisa no Firefox, abre URLs e apps instalados, busca arquivos (f:) e executa comandos no terminal (>/!)",
+    "icon": "system-search",
+    "version": "1.0",
+    "author": "megapocket",
+    "max-instances": 1
+}
+

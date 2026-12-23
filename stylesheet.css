@@ -1,0 +1,49 @@
+/* Container */
+.web-search-box {
+    spacing: 0;
+    background-color: transparent;
+}
+
+/* Campo de pesquisa: tamanho estável em todos os estados */
+.web-search-entry,
+.web-search-entry:hover,
+.web-search-entry:active,
+.web-search-entry:focus {
+    width: 180px;
+    min-width: 180px;
+    height: 24px;
+    min-height: 24px;
+    padding: 0 8px;
+    border-radius: 5px;
+    background-color: transparent;
+    border: 1px solid transparent;
+    box-shadow: none;
+}
+
+/* Se quiser feedback visual no foco, mude só cor/borda — nunca dimensões */
+.web-search-entry:focus {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Garante que o ClutterText interno não encolha ao ganhar foco */
+.web-search-entry StLabel,
+.web-search-entry .clutter-text {
+    min-height: 18px;
+}
+
+/* Ícone da lupa */
+.web-search-icon {
+    icon-size: 16px;
+}
+
+/* Remove fundo/hover padrão do applet no painel */
+.web-search-applet,
+.web-search-applet:hover,
+.web-search-applet:active,
+.web-search-applet:checked,
+.web-search-applet:focus {
+    background-color: transparent;
+    box-shadow: none;
+}
+
