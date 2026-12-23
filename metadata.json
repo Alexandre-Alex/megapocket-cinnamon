@@ -1,0 +1,7 @@
+{
+    "uuid": "pocket-transparency@megapocket",
+    "name": "Pocket Transparency",
+    "description": "Controla a transparência do painel Cinnamon",
+    "version": "1.0",
+    "cinnamon-version": ["6.8"]
+}
