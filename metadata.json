@@ -1,9 +1,0 @@
-{
-    "uuid": "system-monitor@megapocket",
-    "name": "System Monitor",
-    "description": "Monitor de recursos do sistema",
-    "version": "0.2",
-    "max-instances": 1,
-    "prevent-decorations": false
-}
-
